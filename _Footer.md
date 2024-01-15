@@ -1,0 +1,1 @@
+Kontopodis Emmanouil "Find a way to love what you do. And that action will always reward you with something valuable… maybe not money… but something valuable like knowledge and wisdom"
