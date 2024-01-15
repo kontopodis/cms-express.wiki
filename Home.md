@@ -1,10 +1,4 @@
-﻿Kontopodis Emmanouil 
-"Find a way to love what you do. And that action will always reward you with something valuable… maybe not money… but something valuable like knowledge and wisdom"
-
-
-
-
-CMS EXPRESS
+### CMS EXPRESS
 AN EASY WAY TO BUILD APPS
 OVERVIEW
 CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with node.js and express.js. 
