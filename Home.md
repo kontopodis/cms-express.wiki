@@ -29,33 +29,43 @@ Version 1.0.0
 #get: /
 Type: pug.js
 The homepage of the app. 
+
 #get: /articles
 Type: json response
 Rate limit: 1 per minute
+
 #get: /article?id=id
 Type: json response
 Rate limit: 1 per 10 seconds
+
 #get: /about
 Type: pug.js
 Rate limit: 1 per 10 seconds
+
 #post: /login
 Type: json response
 Rate limit: 1 per minute
+
 #post: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
+
 #patch: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
+
 #delete: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
+
 #post: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per minute
+
 #patch: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per 10 seconds
+
 #delete: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per minute
