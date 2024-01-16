@@ -29,36 +29,46 @@ CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with nod
 * delete: /admin/dashboard/articles
 
 
-## get: /
+### get: /
 Type: pug.js
 The homepage of the app. 
-#get: /articles
+
+### get: /articles
 Type: json response
 Rate limit: 1 per minute
-#get: /article?id=id
+
+### get: /article?id=id
 Type: json response
 Rate limit: 1 per 10 seconds
-#get: /about
+
+### get: /about
 Type: pug.js
 Rate limit: 1 per 10 seconds
-#post: /login
+
+### post: /login
 Type: json response
 Rate limit: 1 per minute
-#post: /admin/dashboard/users
+
+### post: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
-#patch: /admin/dashboard/users
+
+### patch: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
-#delete: /admin/dashboard/users
+
+### delete: /admin/dashboard/users
 Type: json response
 Rate limit: 1 per minute
-#post: /admin/dashboard/articles
+
+### post: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per minute
-#patch: /admin/dashboard/articles
+
+### patch: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per 10 seconds
-#delete: /admin/dashboard/articles
+
+### delete: /admin/dashboard/articles
 Type: json response
 Rate limit: 1 per minute
