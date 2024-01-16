@@ -1,17 +1,17 @@
 ### /
 - method: get
 - Type: pug.js
-- The homepage of the app. 
+- Rate limit: 1 per 5 seconds
 
 ### /articles
 - method: post
 - Type: json response
-- Rate limit: 1 per minute
+- Rate limit: 1 per 5 seconds
 
 ### /article?id=id
 - method: get
 - Type: json response
-- Rate limit: 1 per 10 seconds
+- Rate limit: 1 per 5 seconds
 
 ### /about
 - method: get
