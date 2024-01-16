@@ -16,7 +16,7 @@ CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with nod
 
 ### Api routes:
 
-* [/](#Homepage/)
+* [/](#homepage/)
 * get: /articles
 * get: /article?id=id
 * get: /about
