@@ -29,7 +29,7 @@ CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with nod
 * delete: /admin/dashboard/articles
 
 
-### /
+### Homepage :/
 - method: get
 - Type: pug.js
 - The homepage of the app. 
