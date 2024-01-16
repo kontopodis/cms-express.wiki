@@ -6,7 +6,7 @@
 
 CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with node.js and express.js. 
 
-** Version 1.0.0 **
+**Version 1.0.0**
 
 ### Incorporations
 > 1. Rate limit to eliminate abuse of the end points 
