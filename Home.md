@@ -1,20 +1,20 @@
 # CMS EXPRESS
 
-#### AN EASY WAY TO BUILD APPS
+** AN EASY WAY TO BUILD APPS **
 
 ## OVERVIEW
 
 CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with node.js and express.js. 
 
-** Version 1.0.0
+** Version 1.0.0 **
 
-### Incorporations:
+### Incorporations
 > 1. Rate limit to eliminate abuse of the end points 
 > 2. A tool for xss, sql injection and Unix based attacks.
 > 3. Basic implementation of a user API.
 > 4. Basic implementation of an Articles API
 
-### Api routes:
+### Api routes
 
 * get: /
 * get: /articles
