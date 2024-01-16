@@ -16,8 +16,8 @@ CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with nod
 
 ### Api routes:
 
-* [/](#homepage-)
-* get: /articles
+* [/](#homepage)
+* [/articles](#/articles)
 * get: /article?id=id
 * get: /about
 * post: /login
@@ -29,18 +29,18 @@ CMS EXPRESS is a ready made api tool to build fast any kind of Web apps with nod
 * delete: /admin/dashboard/articles
 
 
-### Homepage :/
+### Homepage /
 - method: get
 - Type: pug.js
 - The homepage of the app. 
 
-### get: /articles
-Type: json response
-Rate limit: 1 per minute
+### /articles
+- Type: json response
+-Rate limit: 1 per minute
 
-### get: /article?id=id
-Type: json response
-Rate limit: 1 per 10 seconds
+### /article?id=id
+-Type: json response
+-Rate limit: 1 per 10 seconds
 
 ### get: /about
 Type: pug.js
